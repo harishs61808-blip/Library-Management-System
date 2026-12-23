@@ -37,4 +37,7 @@ A Library Management System developed using C programming. It helps manage books
    `.\library.exe`
 
 ## Project Team
-Add your three team members' names here.
+ 7376261CS217  JAIPRANUV K
+ 7376261CS193  GOKULNATHAN B 
+ 7376261CS205  HARISH S
+
